@@ -8,13 +8,14 @@ export default function HeroSection() {
                 <Reveal>
                     <div className="hero-content">
                         <h1>Dan Hilerowicz</h1>
-                        <p className="subtitle">Full‑stack engineer with 8+ years building scalable web applications, backend services, and polished, high‑performance UIs.</p>
+                        <p className="hero-role">Senior Full-Stack AI Engineer</p>
+                        <p className="subtitle">8+ years building scalable, cloud-native web applications at Nordstrom, Wix, and NetApp — and shipping production AI products with MCP servers, Claude, Gemini, and modern TypeScript stacks.</p>
                         <div className="hero-ctas">
                             <a className="cta" href="#projects">See my work</a>
-                        
+                            <a className="cta-secondary" href="#experience">Experience</a>
                         </div>
                         <div className="hero-meta">
-                            <span>React · Next.js · TypeScript · Node.js & Server · Databases · CI/CD · UX</span>
+                            <span>TypeScript · React · Next.js · Node.js · MCP · Claude &amp; Gemini APIs · Vercel AI SDK · GCP / AWS</span>
                         </div>
                     </div>
                 </Reveal>

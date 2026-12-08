@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Dan Hilerowicz - Full-stack Engineer",
-  description: "Portfolio of Dan Hilerowicz, a full-stack developer specializing in frontend development with React and Next.js.",
+  title: "Dan Hilerowicz — Senior Full-Stack AI Engineer",
+  description: "Portfolio of Dan Hilerowicz, Senior Full-Stack AI Engineer with 8+ years building scalable web applications and production AI products with TypeScript, React, Next.js, Node.js, MCP, Claude, and Gemini.",
 };
 
 export default function RootLayout({
